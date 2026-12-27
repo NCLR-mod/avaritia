@@ -1,0 +1,20 @@
+{
+  "type": "avaritia:extreme_crafting_json",
+  "result": "avaritia:ultimate_stew",
+  "width": 0,
+  "height": 0,
+  "cells": [
+    "avaritia:neutron_pile",
+    "minecraft:wheat",
+    "minecraft:carrot",
+    "minecraft:potato",
+    "minecraft:beetroot",
+    "minecraft:apple",
+    "minecraft:melon_slice",
+    "minecraft:pumpkin",
+    "minecraft:cactus",
+    "minecraft:red_mushroom",
+    "minecraft:brown_mushroom"
+  ],
+  "show_notification": false
+}

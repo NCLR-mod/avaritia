@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/resource/crystal_matrix",
+    "down": "avaritia:blocks/resource/crystal_matrix",
+    "north": "avaritia:blocks/resource/crystal_matrix",
+    "south": "avaritia:blocks/resource/crystal_matrix",
+    "east": "avaritia:blocks/resource/crystal_matrix",
+    "west": "avaritia:blocks/resource/crystal_matrix",
+    "particle": "avaritia:blocks/resource/crystal_matrix"
+  }
+}

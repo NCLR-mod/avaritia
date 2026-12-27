@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "avaritia:items/tools/infinity_bow/idle",
+    "layer1": "avaritia:items/tools/infinity_bow/idle_cosmic_baked"
+  }
+}

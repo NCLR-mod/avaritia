@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "avaritia:items/tools/infinity_bow/pull_1",
+    "layer1": "avaritia:items/tools/infinity_bow/pull_1_cosmic_baked"
+  }
+}

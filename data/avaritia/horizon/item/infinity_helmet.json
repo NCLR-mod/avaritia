@@ -1,0 +1,41 @@
+{
+  "template": "minecraft:netherite_helmet",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 109989,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "avaritia:armor_head",
+        "amount": 8,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "avaritia:toughness_head",
+        "amount": 4.0,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:max_health",
+        "id": "avaritia:health_head",
+        "amount": 5.0,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "avaritia:knockback_head",
+        "amount": 0.25,
+        "operation": "add_value",
+        "slot": "head"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "avaritia:infinity"
+    }
+  }
+}

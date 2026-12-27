@@ -1,0 +1,10 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:double_craft",
+  "width": 1,
+  "height": 1,
+  "cells": [
+    "avaritia:triple_craft"
+  ],
+  "show_notification": false
+}

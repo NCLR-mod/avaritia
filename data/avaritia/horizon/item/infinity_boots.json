@@ -1,0 +1,48 @@
+{
+  "template": "minecraft:netherite_boots",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 129987,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "avaritia:armor_feet",
+        "amount": 4,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "avaritia:toughness_feet",
+        "amount": 4.0,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:max_health",
+        "id": "avaritia:health_feet",
+        "amount": 5.0,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "avaritia:knockback_feet",
+        "amount": 0.25,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:movement_speed",
+        "id": "avaritia:speed_feet",
+        "amount": 0.15,
+        "operation": "add_multiplied_total",
+        "slot": "feet"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "avaritia:infinity"
+    }
+  }
+}

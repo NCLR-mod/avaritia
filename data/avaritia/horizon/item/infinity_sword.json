@@ -1,0 +1,39 @@
+{
+  "template": "minecraft:netherite_sword",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 9999,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "avaritia:attack_damage",
+        "amount": 25,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "avaritia:attack_speed",
+        "amount": 0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:blocks_attacks": {
+      "block_delay_seconds": 0.0,
+      "disable_cooldown_scale": 0.0,
+      "damage_reductions": [
+        {
+          "base": 1.0,
+          "factor": 1.0,
+          "horizontal_blocking_angle": 180.0
+        }
+      ],
+      "item_damage": {
+        "threshold": 0.0,
+        "base": 0.0,
+        "factor": 0.0
+      }
+    }
+  }
+}

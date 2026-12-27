@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/machine/collector/top",
+    "down": "avaritia:blocks/machine/collector/top",
+    "north": "avaritia:blocks/machine/collector/inactive",
+    "south": "avaritia:blocks/machine/collector/side",
+    "east": "avaritia:blocks/machine/collector/side",
+    "west": "avaritia:blocks/machine/collector/side",
+    "particle": "avaritia:blocks/machine/collector/side"
+  }
+}

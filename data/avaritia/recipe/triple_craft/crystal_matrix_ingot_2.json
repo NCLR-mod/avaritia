@@ -1,0 +1,15 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:crystal_matrix_ingot",
+  "width": 3,
+  "height": 2,
+  "cells": [
+    "avaritia:diamond_lattice",
+    "minecraft:nether_star",
+    "avaritia:diamond_lattice",
+    "avaritia:diamond_lattice",
+    "minecraft:nether_star",
+    "avaritia:diamond_lattice"
+  ],
+  "show_notification": false
+}

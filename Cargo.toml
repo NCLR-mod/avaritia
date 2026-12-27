@@ -1,0 +1,14 @@
+[package]
+name = "avaritia-nclr"
+version = "0.9.4"
+edition = "2024"
+publish = false
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+horizon-mod-api = { path = "../../crates/horizon-mod-api" }
+
+[workspace]
+[profile.horizon-wasm]
+inherits = "release"
+panic = "abort"

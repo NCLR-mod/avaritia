@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/triple_craft",
+    "down": "avaritia:blocks/triple_craft",
+    "north": "avaritia:blocks/triple_craft",
+    "south": "avaritia:blocks/triple_craft",
+    "east": "avaritia:blocks/triple_craft",
+    "west": "avaritia:blocks/triple_craft",
+    "particle": "avaritia:blocks/triple_craft"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/dire_crafting_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/dire_crafting_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/double_craft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/collector/inactive"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/collector/side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/collector/top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/compressor/inactive"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/compressor/side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/machine/compressor/top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/resource/crystal_matrix"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/resource/infinity"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/resource/neutronium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:blocks/triple_craft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/armor/boots/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/armor/chestplate/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/armor/helmet/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/armor/legs/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/cosmic_meatballs/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/endest_pearl/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/matter_cluster/empty"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/crystal_matrix_ingot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/diamond_lattice"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/infinity_catalyst"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/infinity_ingot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/neutron_nugget"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/neutron_pile"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/neutronium_ingot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/resource/record_fragment"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/singularity/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/singularity/layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_axe/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/idle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/idle_cosmic_baked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_0_cosmic_baked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_1_cosmic_baked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_bow/pull_2_cosmic_baked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_hoe/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_pickaxe/pickaxe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_shovel/shovel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_sword/cosmic_baked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_sword/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/infinity_sword/layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/tools/skull_sword/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:items/ultimate_stew/layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:entity/equipment/humanoid/infinity"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "avaritia:entity/equipment/humanoid_leggings/infinity"
+    }
+  ]
+}

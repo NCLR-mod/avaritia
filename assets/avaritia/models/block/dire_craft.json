@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/dire_crafting_top",
+    "down": "avaritia:blocks/dire_crafting_top",
+    "north": "avaritia:blocks/dire_crafting_side",
+    "south": "avaritia:blocks/dire_crafting_side",
+    "east": "avaritia:blocks/dire_crafting_side",
+    "west": "avaritia:blocks/dire_crafting_side",
+    "particle": "avaritia:blocks/dire_crafting_side"
+  }
+}

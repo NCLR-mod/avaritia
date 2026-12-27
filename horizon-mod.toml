@@ -1,0 +1,11 @@
+id = "avaritia"
+name = "无尽贪婪"
+version = "0.9.4"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+description = "Avaritia port for NCLR"
+
+[wasm]
+sha512 = "189bbcb8a9e07c3ba9a15435eb9d8fe444f518666599f33d8ea11bade69b78e8ace61e874efeb2e7fc2cc1ea6862d6992bad2b3a76f5fd95049fa673f0d0d9af"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

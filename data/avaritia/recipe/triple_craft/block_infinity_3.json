@@ -1,0 +1,18 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:block_infinity",
+  "width": 3,
+  "height": 3,
+  "cells": [
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot",
+    "avaritia:infinity_ingot"
+  ],
+  "show_notification": false
+}

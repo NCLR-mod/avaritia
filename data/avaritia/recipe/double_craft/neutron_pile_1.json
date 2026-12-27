@@ -1,0 +1,10 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:neutron_pile",
+  "width": 1,
+  "height": 1,
+  "cells": [
+    "avaritia:neutron_nugget"
+  ],
+  "show_notification": false
+}

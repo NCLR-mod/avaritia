@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": "avaritia:crystal_matrix_ingot"
+  },
+  "result": {
+    "id": "avaritia:block_crystal_matrix",
+    "count": 1
+  }
+}

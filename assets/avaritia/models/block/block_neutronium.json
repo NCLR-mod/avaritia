@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/resource/neutronium",
+    "down": "avaritia:blocks/resource/neutronium",
+    "north": "avaritia:blocks/resource/neutronium",
+    "south": "avaritia:blocks/resource/neutronium",
+    "east": "avaritia:blocks/resource/neutronium",
+    "west": "avaritia:blocks/resource/neutronium",
+    "particle": "avaritia:blocks/resource/neutronium"
+  }
+}

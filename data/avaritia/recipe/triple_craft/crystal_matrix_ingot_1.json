@@ -1,0 +1,10 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:crystal_matrix_ingot",
+  "width": 1,
+  "height": 1,
+  "cells": [
+    "avaritia:block_crystal_matrix"
+  ],
+  "show_notification": false
+}

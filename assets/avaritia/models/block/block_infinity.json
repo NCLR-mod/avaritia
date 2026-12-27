@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/resource/infinity",
+    "down": "avaritia:blocks/resource/infinity",
+    "north": "avaritia:blocks/resource/infinity",
+    "south": "avaritia:blocks/resource/infinity",
+    "east": "avaritia:blocks/resource/infinity",
+    "west": "avaritia:blocks/resource/infinity",
+    "particle": "avaritia:blocks/resource/infinity"
+  }
+}

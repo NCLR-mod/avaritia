@@ -1,0 +1,20 @@
+{
+  "type": "avaritia:extreme_crafting_json",
+  "result": "avaritia:cosmic_meatballs",
+  "width": 0,
+  "height": 0,
+  "cells": [
+    "avaritia:neutron_pile",
+    "minecraft:beef",
+    "minecraft:beef",
+    "minecraft:chicken",
+    "minecraft:chicken",
+    "minecraft:porkchop",
+    "minecraft:porkchop",
+    "minecraft:rabbit",
+    "minecraft:rabbit",
+    "minecraft:cod",
+    "minecraft:cod"
+  ],
+  "show_notification": false
+}

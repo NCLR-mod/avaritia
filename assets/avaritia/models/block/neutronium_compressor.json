@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "avaritia:blocks/machine/compressor/top",
+    "down": "avaritia:blocks/machine/compressor/top",
+    "north": "avaritia:blocks/machine/compressor/inactive",
+    "south": "avaritia:blocks/machine/compressor/side",
+    "east": "avaritia:blocks/machine/compressor/side",
+    "west": "avaritia:blocks/machine/compressor/side",
+    "particle": "avaritia:blocks/machine/compressor/side"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "template": "minecraft:netherite_axe",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 9999,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "avaritia:attack_damage",
+        "amount": 7,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "avaritia:attack_speed",
+        "amount": -3.2,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:tool": {
+      "default_mining_speed": 6.0,
+      "damage_per_block": 0,
+      "rules": [
+        {
+          "blocks": "#minecraft:incorrect_for_netherite_tool",
+          "correct_for_drops": false
+        },
+        {
+          "blocks": "#minecraft:mineable/axe",
+          "speed": 9999.0,
+          "correct_for_drops": true
+        }
+      ]
+    }
+  }
+}

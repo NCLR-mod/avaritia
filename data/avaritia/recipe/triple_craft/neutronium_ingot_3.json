@@ -1,0 +1,18 @@
+{
+  "type": "avaritia:compressed_crafting_json",
+  "result": "avaritia:neutronium_ingot",
+  "width": 3,
+  "height": 3,
+  "cells": [
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget",
+    "avaritia:neutron_nugget"
+  ],
+  "show_notification": false
+}

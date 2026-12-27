@@ -1,0 +1,24 @@
+{
+  "type": "avaritia:extreme_crafting_json",
+  "result": "avaritia:infinity_catalyst",
+  "width": 0,
+  "height": 0,
+  "cells": [
+    "minecraft:emerald_block",
+    "avaritia:diamond_lattice",
+    "avaritia:crystal_matrix_ingot",
+    "avaritia:neutron_pile",
+    "avaritia:neutron_nugget",
+    "avaritia:neutronium_ingot",
+    "avaritia:ultimate_stew",
+    "avaritia:cosmic_meatballs",
+    "avaritia:endest_pearl",
+    "avaritia:singularity_iron",
+    "avaritia:singularity_gold",
+    "avaritia:singularity_lapis",
+    "avaritia:singularity_redstone",
+    "avaritia:singularity_quartz",
+    "avaritia:record_fragment"
+  ],
+  "show_notification": false
+}
